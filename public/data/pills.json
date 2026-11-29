@@ -8,7 +8,7 @@
     "category": "records",
     "badge": "CAMPIONE DEL MONDO 2026",
     "title": "Andrea Kimi Antonelli è Campione del Mondo 2026: trionfo iridato con 4 gare di anticipo!",
-    "subtext": "Con 402 punti e 98 lunghezze di vantaggio su Max Verstappen dopo il GP del Messico (Round 19), Andrea Kimi Antonelli ha conquistato matematicamente il Titolo Mondiale Piloti 2026. A soli 20 anni e 3 mesi (nato il 2006-08-25), polverizza il record storico di Sebastian Vettel (23 anni e 134 giorni nel 2010), diventando il più giovane Campione del Mondo nella storia della Formula 1 e riportando l'iride in Italia dopo 73 anni da Alberto Ascari (1953 con Ferrari).",
+    "subtext": "Con 427 punti e 111 lunghezze di vantaggio su Max Verstappen dopo il GP del Messico (Round 19), Andrea Kimi Antonelli ha conquistato matematicamente il Titolo Mondiale Piloti 2026. A soli 20 anni e 3 mesi (nato il 2006-08-25), polverizza il record storico di Sebastian Vettel (23 anni e 134 giorni nel 2010), diventando il più giovane Campione del Mondo nella storia della Formula 1 e riportando l'iride in Italia dopo 73 anni da Alberto Ascari (1953 con Ferrari).",
     "delirio_text": "Nelle prime 19 gare della stagione 2026, Antonelli ha collezionato 7 vittorie e 14 podi con la Mercedes, chiudendo aritmeticamente i conti iridati ad Hermanos Rodriguez con oltre un mese di anticipo sul finale di Abu Dhabi.",
     "year": 2026,
     "circuit_id": "lusail",
@@ -106,7 +106,7 @@
     "subtext": "Con il 2° posto di Lewis Hamilton in Messico, la Scuderia Ferrari tocca quota 13 piazzamenti a podio nel Mondiale 2026. Nella sua prima stagione con il Cavallino Rampante, il 7 volte iridato ha già conquistato 7 podi, affiancato dai 6 di Charles Leclerc.",
     "delirio_text": "Era dal 2018 che entrambi i piloti ufficiali della Ferrari non superavano la soglia dei 6 podi a testa nella stessa stagione.",
     "year": 2026,
-    "circuit_id": "las-vegas",
+    "circuit_id": "lusail",
     "absurd": 0.38,
     "state": "post_gara",
     "keywords": [
